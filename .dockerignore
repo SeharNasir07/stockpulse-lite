@@ -1,0 +1,6 @@
+**/venv
+**/.env
+**/__pycache__
+.git
+frontend
+data/online_retail_II.csv
