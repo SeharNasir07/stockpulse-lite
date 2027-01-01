@@ -67,3 +67,7 @@ from rag import ask
 @app.get("/api/ask")
 def ask_api(q: str):
     return ask(q, df)
+
+@app.get("/health")
+def health():
+    return {"status": "ok", "rows": len(df)}
