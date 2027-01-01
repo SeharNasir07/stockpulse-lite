@@ -1,0 +1,4 @@
+Revenue is quantity multiplied by unit price. Cancelled invoices and returns are excluded.
+Orders are the number of unique invoices.
+Average order value is revenue divided by orders.
+Repeat customer rate is the share of identified customers with more than one invoice.

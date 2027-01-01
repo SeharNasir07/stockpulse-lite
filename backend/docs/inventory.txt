@@ -1,0 +1,4 @@
+Keep more safety stock for fast selling products, especially before the September to November peak.
+Review slow moving products every month. Consider discounts, bundles or smaller reorders.
+Reorder point equals average daily demand multiplied by lead time, plus safety stock.
+Do not judge profit from revenue alone. Cost data is needed.

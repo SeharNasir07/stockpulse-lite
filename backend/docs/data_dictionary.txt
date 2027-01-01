@@ -1,0 +1,3 @@
+Dataset: Online Retail II. Columns: Invoice, StockCode, Description, Quantity, InvoiceDate, Price, Customer ID, Country.
+Price is the unit price in pounds. Invoices starting with C are cancellations.
+The data has no cost, profit or stock on hand fields. December 2011 is incomplete.
